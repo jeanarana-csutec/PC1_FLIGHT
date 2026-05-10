@@ -1,0 +1,9 @@
+BOOKING CONFIRMATION
+----------------------
+Customer: Mary Kay
+Email: mary@gmail.com
+Flight Number: AA448
+Airline: American Airlines
+Departure: 2026-05-13 07:00:00.0
+Arrival: 2026-05-13 14:00:00.0
+Booking Date: Sun May 10 12:14:23 PET 2026
